@@ -1,0 +1,9 @@
+.react-router
+build
+node_modules
+README.md
+.next
+.git
+.env*
+test-results
+playwright-report
